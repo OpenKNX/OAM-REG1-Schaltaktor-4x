@@ -188595,13 +188595,13 @@ function SWA_loadLearnedScenes(device, online, progress, context) {
       </ApplicationPrograms>
       <Baggages>
         <Baggage TargetPath="A1\3C\04" Name="ets.png" Id="M-00FA_BG-A1.5C3C.5C04-ets.2Epng">
-          <FileInfo TimeInfo="2026-10-31T13:54:52.6947595Z" />
+          <FileInfo TimeInfo="2026-11-28T20:08:38.4657056Z" />
         </Baggage>
         <Baggage TargetPath="A1\3C\04" Name="Help_de.zip" Id="M-00FA_BG-A1.5C3C.5C04-Help.5Fde.2Ezip">
-          <FileInfo TimeInfo="2026-10-31T13:54:53.2725301Z" />
+          <FileInfo TimeInfo="2026-11-28T20:08:39.0113142Z" />
         </Baggage>
         <Baggage TargetPath="A1\3C\04" Name="Icons.zip" Id="M-00FA_BG-A1.5C3C.5C04-Icons.2Ezip">
-          <FileInfo TimeInfo="2026-10-31T13:54:53.3266420Z" />
+          <FileInfo TimeInfo="2026-11-28T20:08:39.0503216Z" />
         </Baggage>
       </Baggages>
       <Hardware>
